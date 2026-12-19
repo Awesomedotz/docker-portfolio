@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gbenga Samuel | Graphic and Product Designer</title>
+  <meta name="description" content="Portfolio of Gbenga Samuel, graphic and product designer.">
+  <style>
+    :root {
+      --bg: #070b1f;
+      --bg-soft: #0e1433;
+      --card: rgba(255, 255, 255, 0.05);
+      --border: rgba(167, 139, 250, 0.25);
+      --text: #e8ecff;
+      --muted: #a3abd1;
+      --violet: #8b5cf6;
+      --cyan: #22d3ee;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(ellipse at top, #1a1650 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+    #stars { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+    .star {
+      position: absolute;
+      background: #fff;
+      border-radius: 50%;
+      animation: twinkle 3s infinite ease-in-out;
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 1; }
+    }
+    nav, section, footer { position: relative; z-index: 1; }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 6%;
+    }
+    .logo { font-weight: 700; letter-spacing: 1px; color: var(--cyan); }
+    nav ul { display: flex; gap: 24px; list-style: none; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+    nav a:hover { color: var(--cyan); }
+    .hero {
+      text-align: center;
+      padding: 110px 6% 90px;
+    }
+    .hero .hi { color: var(--cyan); letter-spacing: 3px; text-transform: uppercase; font-size: 0.85rem; }
+    .hero h1 {
+      font-size: clamp(2.4rem, 7vw, 4.5rem);
+      margin: 14px 0 10px;
+      background: linear-gradient(90deg, #fff, var(--violet), var(--cyan));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero p.title { font-size: 1.3rem; color: var(--muted); }
+    .btn {
+      display: inline-block;
+      margin-top: 34px;
+      padding: 13px 30px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--violet), var(--cyan));
+      color: #05081a;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .btn:hover { opacity: 0.88; }
+    section.block { padding: 70px 6%; max-width: 1000px; margin: 0 auto; }
+    h2 { font-size: 1.8rem; margin-bottom: 10px; }
+    h2::after {
+      content: '';
+      display: block;
+      width: 54px;
+      height: 3px;
+      margin-top: 8px;
+      border-radius: 3px;
+      background: linear-gradient(90deg, var(--violet), var(--cyan));
+    }
+    .lead { color: var(--muted); margin: 18px 0 30px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px;
+      backdrop-filter: blur(6px);
+    }
+    .card h3 { color: var(--cyan); margin-bottom: 8px; font-size: 1.1rem; }
+    .card p { color: var(--muted); font-size: 0.97rem; }
+    .tag {
+      display: inline-block;
+      margin-top: 14px;
+      margin-right: 6px;
+      padding: 3px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--violet);
+      font-size: 0.8rem;
+    }
+    .contact { text-align: center; }
+    .contact a.mail { color: var(--cyan); font-size: 1.2rem; text-decoration: none; }
+    .contact a.mail:hover { text-decoration: underline; }
+    footer { text-align: center; padding: 40px 6% 50px; color: var(--muted); font-size: 0.85rem; }
+    @media (max-width: 600px) {
+      nav ul { gap: 14px; }
+      .hero { padding-top: 70px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .star { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <div id="stars" aria-hidden="true"></div>
+
+  <nav>
+    <div class="logo">GBENGA SAMUEL</div>
+    <ul>
+      <li><a href="#about"></a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="work.html">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <p class="hi">Hello, I'm</p>
+    <h1>Gbenga Samuel</h1>
+    <p class="title">Graphic and Product Designer</p>
+    <a class="btn" href="work.html">View my work</a>
+  </section>
+
+  <section class="block" id="about">
+    <h2>About me</h2>
+    <p class="lead">
+      I'm a graphic and product designer with over seven years of experience across agencies and freelance work. I design brand identities and logos, and I do product design in Figma. My background is in electronics and embedded systems, and I have a working knowledge of HTML, CSS and JavaScript. Right now I'm learning cloud computing and DevOps.
+    </p>
+  </section>
+
+  <section class="block" id="skills">
+    <h2>Skills</h2>
+    <p class="lead">The tools and areas I work in.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Product design</h3>
+        <p>Designing app and website screens in Figma, from first sketch to clickable prototype.</p>
+        <span class="tag">Figma</span><span class="tag">UI/UX</span>
+      </div>
+      <div class="card">
+        <h3>Branding and logos</h3>
+        <p>Building brand identities, logos and visual styles that businesses can recognise.</p>
+        <span class="tag">Logo design</span><span class="tag">Branding</span>
+      </div>
+      <div class="card">
+        <h3>Cloud computing</h3>
+        <p>Learning AWS fundamentals, Linux servers, networking and web app deployment.</p>
+        <span class="tag">AWS</span><span class="tag">Linux</span><span class="tag">Nginx</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="projects">
+    <h2>Projects</h2>
+    <p class="lead">A few things I have built and learned.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Product design work</h3>
+        <p>Titaflow — Crowdfunding Web Platform. Description: Designed end-to-end web screens in Figma for a crowdfunding and fundraising platform that helps campaign creators connect with backers and manage contributions smoothly.</p>
+        <span class="tag">Figma</span>
+      </div>
+      <div class="card">
+        <h3>Brand and logo work</h3>
+        <p>Ekyz Glam — Visual Identity & Promo Design. Description: Created promotional visuals and cohesive brand styling for Ekyz Glam, a bridal makeup, gele styling, and beauty studio, tailored to highlight services clearly on social channels.</p>
+        <span class="tag">Branding</span>
+      </div>
+      <div class="card">
+        <h3>Linux server on AWS</h3>
+        <p>Launched an Ubuntu server on AWS EC2, secured access, and deployed an Nginx web server that was live on the internet.</p>
+        <span class="tag">EC2</span><span class="tag">Nginx</span><span class="tag">Security groups</span>
+      </div>
+      <div class="card">
+        <h3>This portfolio website</h3>
+        <p>Hand-coded in HTML, CSS and JavaScript, and deployed on a cloud server.</p>
+        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">AWS</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="block contact" id="contact">
+    <h2 style="display:inline-block">Get in touch</h2>
+    <p class="lead">Have a project or an opportunity in mind? I would love to hear from you.</p>
+    <a class="mail" href="mailto:awesomedotisreal@gmail.com">awesomedotisreal@gmail.com</a>
+  </section>
+
+  <footer>&copy; <span id="year"></span> Gbenga Samuel. Designed and deployed in the cloud.</footer>
+
+  <script>
+    var starBox = document.getElementById('stars');
+    for (var i = 0; i < 110; i++) {
+      var s = document.createElement('div');
+      var size = Math.random() * 2.2 + 0.6;
+      s.className = 'star';
+      s.style.width = size + 'px';
+      s.style.height = size + 'px';
+      s.style.top = Math.random() * 100 + '%';
+      s.style.left = Math.random() * 100 + '%';
+      s.style.animationDelay = (Math.random() * 3) + 's';
+      starBox.appendChild(s);
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

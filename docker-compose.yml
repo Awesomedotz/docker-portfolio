@@ -1,0 +1,14 @@
+services:
+  web:
+    build: .
+    container_name: portfolio
+    ports:
+      - "8080:80"
+    environment:
+      - SITE_NAME=Gbenga Samuel Portfolio
+    volumes:
+      - site-data:/data
+    restart: unless-stopped
+
+volumes:
+  site-data:

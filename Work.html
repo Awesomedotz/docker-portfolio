@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work | Gbenga Samuel</title>
+  <meta name="description" content="Design work and experience of Gbenga Samuel, graphic and product designer.">
+  <style>
+    :root {
+      --bg: #070b1f;
+      --card: rgba(255, 255, 255, 0.05);
+      --border: rgba(167, 139, 250, 0.25);
+      --text: #e8ecff;
+      --muted: #a3abd1;
+      --violet: #8b5cf6;
+      --cyan: #22d3ee;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(ellipse at top, #1a1650 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+    #stars { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+    .star { position: absolute; background: #fff; border-radius: 50%; animation: twinkle 3s infinite ease-in-out; }
+    @keyframes twinkle { 0%, 100% { opacity: 0.2; } 50% { opacity: 1; } }
+    nav, header, section, footer { position: relative; z-index: 1; }
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 6%; }
+    .logo { font-weight: 700; letter-spacing: 1px; color: var(--cyan); text-decoration: none; }
+    nav ul { display: flex; gap: 24px; list-style: none; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+    nav a:hover, nav a.active { color: var(--cyan); }
+    header.page-head { text-align: center; padding: 70px 6% 30px; }
+    header.page-head h1 {
+      font-size: clamp(2rem, 6vw, 3.4rem);
+      background: linear-gradient(90deg, #fff, var(--violet), var(--cyan));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    header.page-head p { color: var(--muted); margin-top: 10px; }
+    section.block { padding: 50px 6%; max-width: 1000px; margin: 0 auto; }
+    h2 { font-size: 1.7rem; margin-bottom: 10px; }
+    h2::after {
+      content: '';
+      display: block;
+      width: 54px;
+      height: 3px;
+      margin-top: 8px;
+      border-radius: 3px;
+      background: linear-gradient(90deg, var(--violet), var(--cyan));
+    }
+    .lead { color: var(--muted); margin: 16px 0 26px; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    figure.item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    figure.item img { width: 100%; height: 220px; object-fit: cover; display: block; background: #11183f; }
+    figure.item figcaption { padding: 16px 18px 20px; }
+    figcaption strong { color: var(--cyan); display: block; margin-bottom: 4px; }
+    figcaption span { color: var(--muted); font-size: 0.93rem; }
+    .timeline { border-left: 2px solid var(--border); margin-left: 8px; padding-left: 26px; }
+    .job { position: relative; margin-bottom: 34px; }
+    .job::before {
+      content: '';
+      position: absolute;
+      left: -34px;
+      top: 8px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--violet), var(--cyan));
+    }
+    .job .years { color: var(--violet); font-size: 0.85rem; letter-spacing: 1px; text-transform: uppercase; }
+    .job h3 { margin: 2px 0; font-size: 1.15rem; }
+    .job .where { color: var(--cyan); font-size: 0.95rem; }
+    .job p { color: var(--muted); font-size: 0.95rem; margin-top: 6px; }
+    footer { text-align: center; padding: 40px 6% 50px; color: var(--muted); font-size: 0.85rem; }
+    footer a { color: var(--cyan); text-decoration: none; }
+    @media (prefers-reduced-motion: reduce) { .star { animation: none; } }
+  </style>
+</head>
+<body>
+  <div id="stars" aria-hidden="true"></div>
+
+  <nav>
+    <a class="logo" href="mypage.html">GBENGA SAMUEL</a>
+    <ul>
+      <li><a href="mypage.html">Home</a></li>
+      <li><a href="work.html" class="active">Portfolio</a></li>
+      <li><a href="mypage.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="page-head">
+    <h1>My Portfolio</h1>
+    <p>Designs I have created and the experience behind them.</p>
+  </header>
+
+  <section class="block" id="product">
+    <h2>Product design</h2>
+    <p class="lead">Prototype screens designed in Figma.</p>
+    <div class="gallery">
+      <figure class="item">
+        <img src="images/product-1.png" alt="Figma prototype screen 1">
+        <figcaption><strong>Titaflow</strong><span>A crowdfunding and fundraising web platform designed to connect campaigns with backers seamlessly.</span></figcaption>
+      </figure>
+      <figure class="item">
+        <img src="images/product-2.png" alt="Figma prototype screen 2">
+        <figcaption><strong>Fiatrouter</strong><span>A mobile app for finding and booking fiat routes.</span></figcaption>
+      </figure>
+      <figure class="item">
+        <img src="images/product-3.png" alt="Figma prototype screen 3">
+        <figcaption><strong>EduLearn</strong><span>An interactive ed-tech platform that helps students learn faster while earning rewards.</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="branding">
+    <h2>Branding and logos</h2>
+    <p class="lead">Brand identities and logo designs.</p>
+    <div class="gallery">
+      <figure class="item">
+        <img src="images/brand-1.jpg" alt="Brand design 1">
+        <figcaption><strong>Ekyz Glam</strong><span>Promotional flyer and brand identity for a full-service bridal makeup, gele styling, and beauty studio.</span></figcaption>
+      </figure>
+      <figure class="item">
+        <img src="images/brand-2.jpg" alt="Brand design 2">
+        <figcaption><strong>Christa Cakes & More</strong><span>Marketing flyer and visual branding for a custom cake, pastry, and nationwide catering business.</span></figcaption>
+      </figure>
+      <figure class="item">
+        <img src="images/brand-3.jpg" alt="Brand design 3">
+        <figcaption><strong>Editorial / Publication Design</strong><span>Cover design and editorial layout for a special edition print publication</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="experience">
+    <h2>Experience</h2>
+    <p class="lead">Where I have worked.</p>
+    <div class="timeline">
+      <div class="job">
+        <div class="years">2021 - 2023</div>
+        <h3>Freelance Graphic Designer</h3>
+        <div class="where">Fiverr</div>
+        <p>Designed graphics and brand assets for clients around the world.</p>
+      </div>
+      <div class="job">
+        <div class="years">2018 - 2021</div>
+        <h3>Production Manager and Graphic Designer</h3>
+        <div class="where">Branding Court Limited, Abuja</div>
+        <p>Produced branded materials and managed design work from brief to delivery.</p>
+      </div>
+      <div class="job">
+        <div class="years">2016 - 2018</div>
+        <h3>Graphic Designer and Branding Lead</h3>
+        <div class="where">45 Seconds Graphics, Abuja</div>
+        <p>Led branding work and created designs for clients.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>&copy; <span id="year"></span> Gbenga Samuel. <a href="index.html#contact">Get in touch</a></footer>
+
+  <script>
+    var starBox = document.getElementById('stars');
+    for (var i = 0; i < 110; i++) {
+      var s = document.createElement('div');
+      var size = Math.random() * 2.2 + 0.6;
+      s.className = 'star';
+      s.style.width = size + 'px';
+      s.style.height = size + 'px';
+      s.style.top = Math.random() * 100 + '%';
+      s.style.left = Math.random() * 100 + '%';
+      s.style.animationDelay = (Math.random() * 3) + 's';
+      starBox.appendChild(s);
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
